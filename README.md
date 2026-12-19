@@ -2,19 +2,15 @@
 
 # LiveCaptions Translator Buddy
 
-**Follow live captions with Wakaba Mutsumi. Save either language or both as TXT.**  
-讓小木陪你看雙語字幕，自由選擇要儲存的語言。
-
 [![Latest release](https://img.shields.io/github/v/release/MuuCake/LiveCaptions-Translator-Buddy?label=Download&color=429872)](https://github.com/MuuCake/LiveCaptions-Translator-Buddy/releases/latest)
 ![Windows 11 x64](https://img.shields.io/badge/Windows_11-x64-3277B5)
 ![12 UI languages](https://img.shields.io/badge/UI-12_languages-8369A3)
 
-<img src="assets/captions.gif" width="760" alt="Wakaba Mutsumi beside Korean captions with Traditional Chinese translations in a mint bubble">
+<img src="assets/captions.gif" width="760" alt="Mutsumi Wakaba beside Korean captions with Traditional Chinese translations in a mint bubble">
 
 ### [Download for Windows x64 · 下載最新版](https://github.com/MuuCake/LiveCaptions-Translator-Buddy/releases/latest)
 
-Extract the ZIP → Run the EXE → Click Wakaba → Choose audio → **Start Recording**  
-完整解壓縮 → 執行 EXE → 點一下小木 → 選擇音源 → **開始轉錄**
+Extract the entire ZIP · 請完整解壓縮
 
 </div>
 
@@ -29,23 +25,13 @@ Extract the ZIP → Run the EXE → Click Wakaba → Choose audio → **Start Re
 <td width="54%" align="center" valign="top">
 <strong>Live subtitles · 即時字幕</strong><br><br>
 <a href="assets/bubble.gif"><img src="assets/bubble.gif" width="348" alt="A translation replaces the waiting dots in the same dark subtitle bubble"></a>
-<br><br><strong>Drag &amp; pause · 停住就落地</strong><br><br>
-<a href="assets/pickup.gif"><img src="assets/pickup.gif" width="300" alt="Wakaba hangs from the pointer, drops when it stops moving and stands up again"></a>
+<br><br><strong>Pick up Mutsumi · 拎起小睦</strong><br><br>
+<a href="assets/pickup.gif"><img src="assets/pickup.gif" width="300" alt="Mutsumi hangs from the pointer, drops when it stops moving and stands up again"></a>
 </td>
 </tr>
 </table>
 
-- **Live translation** · Turn on Google Translate and choose a target language. The translation appears in the same bubble.
-- **Bubble view &amp; Save as** · Show both languages on screen and save only the translation, or choose any other combination.  
-  氣泡顯示與 TXT 儲存可分開設定，例如畫面看雙語，檔案只留譯文。
-- **Subtitle files** · Search by date, filename or text. Double-click a result to locate it in File Explorer.  
-  新使用者的 TXT 預設儲存在桌面。雙擊「字幕檔案」中的項目，即可開啟所在資料夾。
-
-<sub>Demos use sample captions and staged interactions. 點選動圖可放大查看。</sub>
-
 ## Appearance · 外觀
-
-The menu follows your Windows theme. 介面會跟隨 Windows 切換深淺色。
 
 <table>
 <tr>
@@ -81,7 +67,7 @@ Change the interface language in the main menu. Choose your spoken language in W
 
 Built by [MuuCake](https://github.com/MuuCake) with Python, PySide6/Qt and Windows Live Captions.
 
-Wakaba Mutsumi is a character from *BanG Dream! Ave Mujica*. This unofficial fan project is not affiliated with Microsoft, Google or the rights holders of *BanG Dream! Ave Mujica*.
+Mutsumi Wakaba is a character from *BanG Dream! Ave Mujica*. This unofficial fan project is not affiliated with Microsoft, Google or the rights holders of *BanG Dream! Ave Mujica*.
 
 The [MIT License](LICENSE) covers the publicly available source files in this repository. The current Windows release is distributed as a compiled application. Its full source is not included. Third-party libraries, artwork, characters and trademarks remain subject to their respective rights and licenses.
 
