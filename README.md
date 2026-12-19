@@ -13,21 +13,10 @@
 
 ### [Download for Windows x64 · 下載最新版](https://github.com/MuuCake/LiveCaptions-Translator-Buddy/releases/latest)
 
-Windows 11 Live Captions · No Python required  
-需使用 Windows 11 即時字幕，無須安裝 Python
+Extract the ZIP → Run the EXE → Click Wakaba → Choose audio → **Start Recording**  
+完整解壓縮 → 執行 EXE → 點一下小木 → 選擇音源 → **開始轉錄**
 
 </div>
-
-## Quick start · 快速開始
-
-| English | 繁體中文 |
-| --- | --- |
-| **1.** Under **Assets**, download and extract the full **Windows x64 ZIP**. | 在發行頁下載 **Windows x64 ZIP**，完整解壓縮。 |
-| **2.** Run the **LiveCaption** EXE. Keep `_internal` beside it. | 執行 **LiveCaption** 開頭的程式，保留同一層的 `_internal` 資料夾。 |
-| **3.** Click Wakaba, choose **System Audio** or **Microphone**, then **Start Recording**. | 點一下小木，選擇「系統音訊」或「麥克風」，再按「開始轉錄」。 |
-
-**Next time** · Use **Quick start** to record with your last audio source.  
-下次按「快速轉錄」，就能沿用上次的音源。
 
 ## Caption Buddy · 字幕助手
 
